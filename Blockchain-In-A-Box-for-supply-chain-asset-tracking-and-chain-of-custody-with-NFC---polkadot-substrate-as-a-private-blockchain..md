@@ -2,6 +2,7 @@
 
 (with NFC + polkadot substrate as a private blockchain)
 
+## Rev 2
 
 This document is released under the terms of the [Apache 2.0 License](https://raw.githubusercontent.com/IoTone/IoToneSpec_UniversalServiceMetadata/master/LICENSE)
 
@@ -70,12 +71,15 @@ The goal is to create a simple coffee "supply chain" example that shows the harv
 1. Any supply chain members would run nodes as participants in a distributed manner
 1. NFC can be used to identify coffee beans
 1. NFC can be used to identify account owners in the supply chain's decentralized organization
+1. Users can interact with the coffee supply chain via a web browser
+1. Users can interact with the coffee supply chain via a mobile app
+1. A single blockchain node can be deployed and accessed on a LAN
 
 ![Architecture](https://user-images.githubusercontent.com/64202/143393161-7b40484f-6d5a-4445-a711-7a1a153bd8e0.png "Architecture")
 
 ## Implementation
 
-The proposed implementation alternatives should be capable of running on a local development environment and will use a private blockchain deployment.  Several alternative implementations are explored below.
+The proposed implementation alternatives should be capable of running on a local development environment and will use a private blockchain deployment.  Several alternative implementations are explored below.  Not included in this implementation: a multi-node blockchain example.  This will be explored in a future implementation.
 
 ### Alternative 1
 
