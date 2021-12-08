@@ -2,7 +2,7 @@
 
 (with NFC + polkadot substrate as a private blockchain)
 
-## Rev 2
+## Rev 3
 
 This document is released under the terms of the [Apache 2.0 License](https://raw.githubusercontent.com/IoTone/IoToneSpec_UniversalServiceMetadata/master/LICENSE)
 
@@ -74,6 +74,13 @@ The goal is to create a simple coffee "supply chain" example that shows the harv
 1. Users can interact with the coffee supply chain via a web browser
 1. Users can interact with the coffee supply chain via a mobile app
 1. A single blockchain node can be deployed and accessed on a LAN
+
+Rules that apply to steps in the process are as follows:
+
+- beans are always harvested.  You can't skip harvesting
+- processing is optional (this step can be skipped since processing is a step that is often just skipped and they go with "natural" process)
+- packing is optional  (some beans go straight from processing or harvesting into roasting without being packed and sold / distributed)
+- Transport is an optional step that can go anywhere in between each step (for example, you could harvest, transport, process, transport, package, transport, roast, transport, package for retail, transport).  Part of the goal here is to start to give the consumer (and the manufacturer / brand) an idea of the carbon footprint of the beans.
 
 ![Architecture](https://user-images.githubusercontent.com/64202/143393161-7b40484f-6d5a-4445-a711-7a1a153bd8e0.png "Architecture")
 
