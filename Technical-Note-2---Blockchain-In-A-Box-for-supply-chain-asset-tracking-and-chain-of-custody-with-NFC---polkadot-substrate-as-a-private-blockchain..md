@@ -43,6 +43,7 @@ NOTE3: Most blockchains assume Internet with a capital I.  In fact, some vertica
   logic (e.g. separate pallets for product [registry](chain/pallets/registrar) &
   [tracking](https://github.com/stiiifff/pallet-product-tracking)).
 - [NFC Digital Protocol](https://members.nfc-forum.org/apps/group_public/download.php/14778/NFC8_DigitalProtocol.pdf)
+- [Supply Chain and Chain of Custody, ISO 22095](https://www.iso.org/news/ref2574.html)
 
 ## Requirements 
 
