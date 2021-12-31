@@ -2,7 +2,7 @@
 
 (with NFC + polkadot substrate as a private blockchain)
 
-## Rev 3
+## Rev 4
 
 This document is released under the terms of the [Apache 2.0 License](https://raw.githubusercontent.com/IoTone/IoToneSpec_UniversalServiceMetadata/master/LICENSE)
 
@@ -16,7 +16,7 @@ NOTE: This document will focus on Polkadot Substrate v3 and seeks to make it pos
 
 NOTE2: Most blockchains make assumptions that devices have infinite compute resources, infinite bandwidth, unlimited storage, and substantial RAM.  As we focus on tiny devices in the IoT vertical space, we have to rethink the practicality of these assumptions.  Network may not always be on, devices may not be able to run full nodes, ram may be finite, mining compute may be too expensive in terms of resource use, etc.
 
-NOTE3: Most blockchains assume Internet with a capital I.  In fact, some vertical DAPP deployments will not be on the Internet.  They will be in completely closed environments.  This document explores challenges and considerations for private networks.  And simply because the focus is on IoT devices, it does not preclude the usefulness of these concepts for larger scale cloud deployments.
+NOTE3: Most blockchains assume Internet with a capital I.  In fact, some vertical dApp deployments will not be on the Internet.  They will be in completely closed environments.  This document explores challenges and considerations for private networks.  And simply because the focus is on IoT devices, it does not preclude the usefulness of these concepts for larger scale cloud deployments.
 
 ## Conformance
 
@@ -74,6 +74,10 @@ The goal is to create a simple coffee "supply chain" example that shows the harv
 1. Users can interact with the coffee supply chain via a web browser
 1. Users can interact with the coffee supply chain via a mobile app
 1. A single blockchain node can be deployed and accessed on a LAN
+1. The web application frontend will provide a basic UX based on the original substrate enterprise example
+1. Web Forms should present tooltip icons to explain each input field with an example value if the units or format need explanation
+1. Web Forms should enforce constraints on input and perform validation (no invalid input or data out of a valid range)
+1. Web Forms should scrub incoming data for whitespace and nonprintable characters
 
 Rules that apply to steps in the process are as follows:
 
